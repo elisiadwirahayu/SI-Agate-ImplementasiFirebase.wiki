@@ -54,7 +54,7 @@ dari Unity untuk mempermudah pengerjaan.
 |Assets|.png|Gambar yang digunakan di game|
 |Code script|.cs|Game script|
 ### 2.5 Technical Code
-2.5.1 Technical specification
+**2.5.1** Technical specification
 |Type|Description|
 |---|------------|
 |Platform:|AndroidMobile|
