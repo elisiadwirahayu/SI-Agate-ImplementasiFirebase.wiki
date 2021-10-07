@@ -79,10 +79,10 @@ Pada game ini, akan diimplementasikan kedua solusi tersebut agar game dapat mela
 ## 4 TechnicalDesign
 ### 4. 1 ClassDiagram
 Diagram class yang digunakan dalam game adalah sebagai berikut.
-![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-a0046.appspot.com/o/Technical%20Diagram%20Incremental%20Game%2Fclass%20diagram.png?alt=media&token=fb1ad8ac-446a-45dc-b41a-9b726eb7401d)
+![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-a0046.appspot.com/o/Technical%20Diagram%20Incremental%20Game%2Fclass%20diagram.jpg?alt=media&token=7a536db7-a792-4a37-9be4-37c7e60f9d69)
 ### 4. 2 ActivityDiagram
 Diagram aktivitas untuk menggambarkan alur permainan dalam Incremental Game adalah sebagai berikut.
-![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-a0046.appspot.com/o/Technical%20Diagram%20Incremental%20Game%2Factivity%20diagram.png?alt=media&token=a9d8be3d-a5de-4340-8f8d-af2e45aed4fa)
+![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-a0046.appspot.com/o/Technical%20Diagram%20Incremental%20Game%2Factivity%20diagram.jpg?alt=media&token=3f661dc7-a5bc-45fa-8fbb-9091e802df6e)
 
 ## 5 AdministrativeData
 
