@@ -12,7 +12,9 @@
 
 ## 1 Introduction
 ```
-Incremental Game merupakan sebuah game di mana player bertujuan untuk meng-upgrade setiap resource yang ada untuk selalu memajukan progress-nya. Game ini menggunakan elemen tap-tap untuk menghasilkan gold yang memperkaya player. Game ini akan menggunakan Canvas UI dan komponennya di Unity dan penerapan Singleton pada script.
+Incremental Game merupakan sebuah game di mana player bertujuan untuk meng-upgrade setiap resource yang ada untuk
+selalu memajukan progress-nya. Game ini menggunakan elemen tap-tap untuk menghasilkan gold yang memperkaya player.
+Game ini akan menggunakan Canvas UI dan komponennya di Unity dan penerapan Singleton pada script.
 ```
 
 ### 1. 1 Purpose&Objective
